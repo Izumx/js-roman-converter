@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "cr-numeral": "^2.0.1"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}
